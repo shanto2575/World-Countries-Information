@@ -29,8 +29,8 @@ const Country = ({ country,handlerVisitedCountries,handlerVisitedFlags}) => {
             <p>Area: {country.area.area} {country.area.area > 300000 ? 'Big Countries' : 'Small Countries'}</p>
             <p>population: {country.population.population}</p>
             <p>Continents: {country.continents.continents}</p>
-            <button onClick={handler}>{visit ? 'visited' : 'Not visited'}</button>
-            <button onClick={()=>{handlerVisitedFlags(country.flags.flags.png)}}>Add Visited Flags</button>
+            <button className='btn' onClick={handler}>{visit ? 'visited' : 'Not visited'}</button>
+            <button className='btn' onClick={()=>{handlerVisitedFlags(country.flags.flags.png)}}>Add Visited Flags</button>
         </div>
     );
 };

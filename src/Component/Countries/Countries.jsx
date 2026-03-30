@@ -24,7 +24,7 @@ const Countries = ({ CountriesPromise }) => {
     const Countries = CountriesData.countries;
     return (
         <div>
-            <h4>Total Countries : {Countries.length}</h4>
+            <h4>visited Countries : {Countries.length}</h4>
             <p>Total Visited Countries:{visitedCountries.length} </p>
             <p>Total Visited Flags: {VisitedFlag.length}</p>
             <ol>
